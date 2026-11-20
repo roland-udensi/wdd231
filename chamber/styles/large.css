@@ -29,6 +29,20 @@
     .footer-content {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    .home-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .spotlights {
+        grid-column: 1 / -1;
+    }
+
+    #spotlight-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
 }
 
 @media (min-width: 900px) {
@@ -37,6 +51,26 @@
     }
 
     .footer-content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .home-content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .events {
+        grid-column: span 1;
+    }
+
+    .weather {
+        grid-column: span 1;
+    }
+
+    .spotlights {
+        grid-column: 1 / -1;
+    }
+
+    #spotlight-container {
         grid-template-columns: repeat(3, 1fr);
     }
 }
