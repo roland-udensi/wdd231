@@ -1,5 +1,21 @@
 /* Larger screen styles */
+
 @media (min-width: 640px) {
+
+    header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+    .header-content {
+        flex-wrap: nowrap;
+        flex: 1;
+        justify-content: space-between;
+        width: 100%;
+    }
+    
     #menu-button {
         display: none;
     }
@@ -7,13 +23,14 @@
     nav {
         display: flex;
         flex-direction: row;
+        align-items: center;
         width: auto;
         margin-top: 0;
+        gap: 0.5rem;
     }
 
     nav a {
         padding: 0.8rem 1rem;
-        
     }
 
     .members-grid {
@@ -46,6 +63,7 @@
 }
 
 @media (min-width: 900px) {
+
     .members-grid {
         grid-template-columns: repeat(3, 1fr);
     }

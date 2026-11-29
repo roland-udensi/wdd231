@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Join the Port Harcourt Chamber of Commerce and grow your business through networking, resources, and opportunities.">
+    <meta name="author" content="Roland Udensi">
+
+    <title>Join | Port Harcourt Chamber of Commerce</title>
+
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <link rel="stylesheet" href="styles/join.css">
+
+    <script src="scripts/join.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Port Harcourt Chamber of Commerce logo">
+                <span class="logo-name">Port Harcourt</span>
+                <span class="logo-subtitle">Chamber of Commerce</span>
+            </a>
+    
+            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+    
+            <nav id="navigation">
+                <a href="index.html">Home</a>
+                <a href="directory.html">Directory</a>
+                <a href="join.html" class="active" aria-current="page">Join</a>
+                <a href="discover.html">Discover</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main class="join-main">
+        <h1>Become a Member</h1>
+        <p class="join-intro">
+            Join the Port Harcourt Chamber of Commerce and connect with
+            businesses, opportunities, and resources that help you grow.
+        </p>
+
+        <div class="join-layout">
+
+            <!-- APPLICATION FORM -->
+            <section class="form-section">
+                <h2>Membership Application</h2>
+
+                <form action="thankyou.html" method="get">
+
+                    <label>
+                        First Name
+                        <input type="text" name="firstName" title="Enter your first name" autocomplete="given-name"
+                            required>
+                    </label>
+
+                    <label>
+                        Last Name
+                        <input type="text" name="lastName" title="Enter your last name" autocomplete="family-name"
+                            required>
+                    </label>
+
+                    <label>
+                        Organizational Title
+                        <input type="text" name="organizationTitle"
+                            title="Your title within your organization. Minimum seven characters, letters, hyphens, and spaces only."
+                            autocomplete="organization-title" pattern="[A-Za-z -]{7,}" minlength="7">
+                    </label>
+
+                    <label>
+                        Email Address
+                        <input type="email" name="email" title="Enter your email address" autocomplete="email"
+                            placeholder="example@email.com" required>
+                    </label>
+
+                    <label>
+                        Mobile Phone Number
+                        <input type="tel" name="phone" title="Enter your mobile phone number" autocomplete="tel"
+                            required>
+                    </label>
+
+                    <label>
+                        Business / Organization Name
+                        <input type="text" name="organization" title="Enter your business or organization name"
+                            autocomplete="organization" required>
+                    </label>
+
+                    <fieldset class="membership-field">
+                        <legend>Membership Level</legend>
+
+                        <label class="radio-label">
+                            <input type="radio" name="membership" value="np">
+                            NP Membership (Non-Profit)
+                        </label>
+
+                        <label class="radio-label">
+                            <input type="radio" name="membership" value="bronze">
+                            Bronze Membership
+                        </label>
+
+                        <label class="radio-label">
+                            <input type="radio" name="membership" value="silver">
+                            Silver Membership
+                        </label>
+
+                        <label class="radio-label">
+                            <input type="radio" name="membership" value="gold">
+                            Gold Membership
+                        </label>
+                    </fieldset>
+
+                    <label>
+                        Business / Organization Description
+                        <textarea name="description" title="Describe your business or organization" rows="5"></textarea>
+                    </label>
+
+                    <input type="hidden" name="timestamp" id="timestamp">
+
+                    <input type="submit" value="Submit Membership Application" class="submit-button">
+                </form>
+            </section>
+
+            <!-- MEMBERSHIP CARDS -->
+            <section class="membership-section">
+                <h2>Membership Levels</h2>
+
+                <div class="membership-cards">
+
+                    <article class="membership-card np-card">
+                        <h3>NP Membership</h3>
+                        <p>For nonprofit organizations</p>
+                        <button type="button" class="info-button" data-modal="np-modal">
+                            View Benefits
+                        </button>
+                    </article>
+
+                    <article class="membership-card bronze-card">
+                        <h3>Bronze Membership</h3>
+                        <p>Start building business connections</p>
+                        <button type="button" class="info-button" data-modal="bronze-modal">
+                            View Benefits
+                        </button>
+                    </article>
+
+                    <article class="membership-card silver-card">
+                        <h3>Silver Membership</h3>
+                        <p>Grow your visibility and network</p>
+                        <button type="button" class="info-button" data-modal="silver-modal">
+                            View Benefits
+                        </button>
+                    </article>
+
+                    <article class="membership-card gold-card">
+                        <h3>Gold Membership</h3>
+                        <p>Premium business opportunities</p>
+                        <button type="button" class="info-button" data-modal="gold-modal">
+                            View Benefits
+                        </button>
+                    </article>
+
+                </div>
+            </section>
+        </div>
+
+        <!-- MODALS -->
+
+        <dialog id="np-modal">
+            <h2>NP Membership Benefits</h2>
+            <ul>
+                <li>Free membership for nonprofit organizations</li>
+                <li>Access to chamber networking events</li>
+                <li>Community partnership opportunities</li>
+                <li>Business resource information</li>
+            </ul>
+            <button class="close-modal">Close</button>
+        </dialog>
+
+        <dialog id="bronze-modal">
+            <h2>Bronze Membership Benefits</h2>
+            <ul>
+                <li>Access to networking events</li>
+                <li>Business development resources</li>
+                <li>Member newsletter</li>
+                <li>Discounted event attendance</li>
+            </ul>
+            <button class="close-modal">Close</button>
+        </dialog>
+
+        <dialog id="silver-modal">
+            <h2>Silver Membership Benefits</h2>
+            <ul>
+                <li>All Bronze membership benefits</li>
+                <li>Business training workshops</li>
+                <li>Advertising opportunities</li>
+                <li>Event discounts</li>
+                <li>Business spotlight opportunities</li>
+            </ul>
+            <button class="close-modal">Close</button>
+        </dialog>
+
+        <dialog id="gold-modal">
+            <h2>Gold Membership Benefits</h2>
+            <ul>
+                <li>All Silver membership benefits</li>
+                <li>Premium homepage business spotlight</li>
+                <li>Priority event promotion</li>
+                <li>Exclusive networking opportunities</li>
+                <li>Premium advertising opportunities</li>
+            </ul>
+            <button class="close-modal">Close</button>
+        </dialog>
+
+    </main>
+
+    <footer>
+        <!-- Keep your existing chamber footer here -->
+        <p>Port Harcourt Chamber of Commerce</p>
+        <p>&copy; <span id="current-year"></span> Roland Udensi</p>
+        <p>Last Modified: <span id="last-modified"></span></p>
+    </footer>
+</body>
+
+</html>

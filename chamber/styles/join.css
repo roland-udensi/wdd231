@@ -1,0 +1,251 @@
+/* JOIN PAGE */
+
+.join-main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.join-main>h1 {
+    color: #142d4e;
+    text-align: center;
+}
+
+.join-intro {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.join-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.form-section,
+.membership-section {
+    background: #f4f6f9;
+    padding: 1.25rem;
+    border-radius: 10px;
+}
+
+.form-section h2,
+.membership-section h2 {
+    color: #142d4e;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+form>label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    font-weight: 600;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: 3px solid #d4a63b;
+    outline-offset: 2px;
+}
+
+.membership-field {
+    border: 1px solid #777;
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+.membership-field legend {
+    font-weight: bold;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0.7rem 0;
+}
+
+.submit-button {
+    background: #142d4e;
+    color: white;
+    padding: 1rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background: #24476e;
+}
+
+.membership-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.membership-card {
+    padding: 1.2rem;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #142d4e;
+    background: white;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+
+    /* Initial-load animation */
+    animation: card-appear 0.7s ease-out both;
+}
+
+.membership-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.membership-card:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.membership-card:nth-child(3) {
+    animation-delay: 0.5s;
+}
+
+.membership-card:nth-child(4) {
+    animation-delay: 0.7s;
+}
+
+@keyframes card-appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.np-card {
+    border-top: 6px solid #697c91;
+}
+
+.bronze-card {
+    border-top: 6px solid #a97142;
+}
+
+.silver-card {
+    border-top: 6px solid #a6a6a6;
+}
+
+.gold-card {
+    border-top: 6px solid #d4a63b;
+}
+
+.info-button {
+    background: #142d4e;
+    color: white;
+    border: none;
+    padding: 0.7rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.info-button:hover,
+.info-button:focus {
+    background: #d4a63b;
+    color: #142d4e;
+}
+
+dialog {
+    border: none;
+    border-radius: 10px;
+    max-width: 450px;
+    width: 90%;
+    padding: 1.5rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+dialog h2 {
+    color: #142d4e;
+}
+
+dialog li {
+    margin-bottom: 0.7rem;
+}
+
+.close-modal {
+    background: #142d4e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 0.7rem 1.2rem;
+    cursor: pointer;
+}
+
+/* DESKTOP */
+
+@media screen and (min-width: 700px) {
+    .join-layout {
+        grid-template-columns: 1.2fr 0.8fr;
+        align-items: start;
+    }
+
+    .membership-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Reduce motion for users who prefer it */
+
+@media (prefers-reduced-motion: reduce) {
+    .membership-card {
+        animation: none;
+    }
+}
+
+
+.appreciation {
+    margin-bottom: 1rem;
+}
+
+.return-home {
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+.return-home {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.8rem 1.2rem;
+    background-color: #142d4e;
+    color: white;
+    border: 1px solid #142d4e;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.return-home:hover {
+    background-color: #24476e;
+}
