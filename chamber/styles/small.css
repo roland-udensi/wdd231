@@ -96,7 +96,7 @@ nav a {
 
 nav a.active {
     background-color: var(--secondary-color);
-    color: #fff;
+    color: #142d4e;
 }
 
 /* Main content */
