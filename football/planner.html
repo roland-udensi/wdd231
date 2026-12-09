@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Create a personal football training schedule and save your favourite exercises.">
+    <meta name="author" content="Roland Udensi">
+    <meta property="og:title" content="Football Training Planner">
+    <meta property="og:description" content="Organize your football training routine.">
+    <meta property="og:type" content="website">
+    <title>Training Planner | Football Training Hub</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="stylesheet" href="styles/style.css">
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html">⚽ Football Hub</a>
+        <button id="menu-button" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="drills.html">Training Drills</a>
+            <a class="active" href="planner.html">Training Planner</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <h1>Your Training Planner</h1>
+            <p>Organize your practice and keep track of your training goals.</p>
+        </section>
+
+        <section class="planner">
+            <h2>My Saved Drills</h2>
+            <div id="saved-drills"></div>
+            <p id="empty-message">You have not saved any drills yet. Visit the Training Drills page to save some.</p>
+        </section>
+
+        <section class="planner">
+            <h2>Create a Training Goal</h2>
+            <form action="thankyou.html" method="get">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="goal">Training Goal</label>
+                <select id="goal" name="goal" required>
+                    <option value="">Choose a goal</option>
+                    <option>Improve ball control</option>
+                    <option>Improve passing</option>
+                    <option>Build fitness</option>
+                    <option>Improve shooting</option>
+                    <option>Develop speed</option>
+                </select>
+
+                <label for="days">Training Days Per Week</label>
+                <input type="number" id="days" name="days" min="1" max="7" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+
+                <button class="btn" type="submit">Submit My Goal</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Football Training Hub | Roland Udensi</p>
+        <a href="attributions.html">Attributions</a>
+</body>
+
+</html>

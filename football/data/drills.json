@@ -1,0 +1,137 @@
+[
+    {
+        "id": 1,
+        "name": "Cone Dribbling",
+        "category": "Ball Control",
+        "level": "Beginner",
+        "duration": "15 minutes",
+        "description": "Dribble through cones while keeping the ball close.",
+        "benefit": "Improves close control and coordination."
+    },
+    {
+        "id": 2,
+        "name": "Wall Passing",
+        "category": "Passing",
+        "level": "Beginner",
+        "duration": "10 minutes",
+        "description": "Pass against a wall and receive the returning ball.",
+        "benefit": "Improves passing accuracy."
+    },
+    {
+        "id": 3,
+        "name": "Sprint Training",
+        "category": "Fitness",
+        "level": "Intermediate",
+        "duration": "20 minutes",
+        "description": "Perform repeated short-distance sprints.",
+        "benefit": "Develops speed and acceleration."
+    },
+    {
+        "id": 4,
+        "name": "Target Shooting",
+        "category": "Shooting",
+        "level": "Beginner",
+        "duration": "15 minutes",
+        "description": "Aim at different target areas of a goal.",
+        "benefit": "Improves shooting accuracy."
+    },
+    {
+        "id": 5,
+        "name": "Juggling Practice",
+        "category": "Ball Control",
+        "level": "Beginner",
+        "duration": "10 minutes",
+        "description": "Keep the ball in the air using both feet.",
+        "benefit": "Improves touch and balance."
+    },
+    {
+        "id": 6,
+        "name": "One-Touch Passing",
+        "category": "Passing",
+        "level": "Intermediate",
+        "duration": "15 minutes",
+        "description": "Pass the ball quickly using one touch.",
+        "benefit": "Develops quick decision making."
+    },
+    {
+        "id": 7,
+        "name": "Agility Ladder",
+        "category": "Fitness",
+        "level": "Intermediate",
+        "duration": "15 minutes",
+        "description": "Move through an agility ladder using different foot patterns.",
+        "benefit": "Improves footwork and agility."
+    },
+    {
+        "id": 8,
+        "name": "Penalty Practice",
+        "category": "Shooting",
+        "level": "Beginner",
+        "duration": "15 minutes",
+        "description": "Practice penalty kicks from the spot.",
+        "benefit": "Builds shooting confidence."
+    },
+    {
+        "id": 9,
+        "name": "Defensive Footwork",
+        "category": "Defending",
+        "level": "Intermediate",
+        "duration": "20 minutes",
+        "description": "Practice side steps and defensive positioning.",
+        "benefit": "Improves defensive movement."
+    },
+    {
+        "id": 10,
+        "name": "Long Passing",
+        "category": "Passing",
+        "level": "Advanced",
+        "duration": "20 minutes",
+        "description": "Practice accurate long-distance passes.",
+        "benefit": "Develops passing range."
+    },
+    {
+        "id": 11,
+        "name": "Shuttle Runs",
+        "category": "Fitness",
+        "level": "Intermediate",
+        "duration": "15 minutes",
+        "description": "Run between marked points repeatedly.",
+        "benefit": "Builds stamina."
+    },
+    {
+        "id": 12,
+        "name": "First Touch",
+        "category": "Ball Control",
+        "level": "Intermediate",
+        "duration": "15 minutes",
+        "description": "Control incoming passes with different parts of your foot.",
+        "benefit": "Improves first touch."
+    },
+    {
+        "id": 13,
+        "name": "Volley Practice",
+        "category": "Shooting",
+        "level": "Advanced",
+        "duration": "20 minutes",
+        "description": "Practice striking the ball before it touches the ground.",
+        "benefit": "Develops striking technique."
+    },
+    {
+        "id": 14,
+        "name": "1v1 Defending",
+        "category": "Defending",
+        "level": "Advanced",
+        "duration": "20 minutes",
+        "description": "Practice positioning against an attacking player.",
+        "benefit": "Improves defensive awareness."
+    },
+    {
+        "id": 15,
+        "name": "Endurance Run",
+        "category": "Fitness",
+        "level": "Beginner",
+        "duration": "25 minutes",
+        "description": "Run at a steady pace for the planned duration.",
+        "benefit": "Builds cardiovascular endurance."
+    }
+]

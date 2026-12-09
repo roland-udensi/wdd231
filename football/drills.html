@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore football training drills for skills, fitness and performance.">
+    <meta name="author" content="Roland Udensi">
+    <meta property="og:title" content="Football Training Drills">
+    <meta property="og:description" content="Explore practical football exercises.">
+    <meta property="og:type" content="website">
+    <title>Training Drills | Football Training Hub</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="stylesheet" href="styles/style.css">
+    <script type="module" src="scripts/drills.js"></script>
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html">⚽ Football Hub</a>
+        <button id="menu-button" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a class="active" href="drills.html">Training Drills</a>
+            <a href="planner.html">Training Planner</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <h1>Football Training Drills</h1>
+            <p>Explore exercises to develop your football abilities.</p>
+            <input type="search" id="search" placeholder="Search training drills..." aria-label="Search drills">
+        </section>
+
+        <p id="status" aria-live="polite">Loading training activities...</p>
+        <section id="drill-container" class="cards drill-grid"></section>
+
+        <dialog id="drill-dialog">
+            <button id="close-dialog" aria-label="Close dialog">✕</button>
+            <div id="dialog-content"></div>
+        </dialog>
+    </main>
+
+    <footer>
+        <p>© 2026 Football Training Hub | Roland Udensi</p>
+        <a href="attributions.html">Attributions</a>
+    </footer>
+</body>
+
+</html>
